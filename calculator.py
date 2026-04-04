@@ -6,7 +6,6 @@ while True:
     num2 = int(input("Enter second number: "))
 
     operation = input("Enter choice (+, -, *, /): ")
-    print(f"You selected: {operation}")
 
     if operation == "+":
         print("Addition selected")
@@ -25,6 +24,11 @@ while True:
 
     elif operation == "/":
         print("Division selected")
+        if num1 and num2 != 0:
+            divide = num1 / num2
+            print(f"Result: {divide}")
+        else:
+            print("Cannot divide by zero")
 
     else:
         print("Invalid choice")
