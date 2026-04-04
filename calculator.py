@@ -9,26 +9,24 @@ while True:
 
     if operation == "+":
         print("Addition selected")
-        add = num1 + num2
-        print(f"Result: {add}")
+        result = num1 + num2
 
     elif operation == "-":
         print("Subtraction selected")
-        subtract = num1 - num2
-        print(f"Result: {subtract}")
+        result = num1 - num2
 
     elif operation == "*":
         print("Multiplication selected")
-        multiply = num1 * num2
-        print(f"Result: {multiply}")
+        result = num1 * num2
 
     elif operation == "/":
         print("Division selected")
         if num1 and num2 != 0:
-            divide = num1 / num2
-            print(f"Result: {divide}")
+            result = num1 / num2
         else:
             print("Cannot divide by zero")
 
     else:
         print("Invalid choice")
+    
+    print(f"Result: {result}")
