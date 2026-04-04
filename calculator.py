@@ -20,6 +20,8 @@ while True:
 
     elif operation == "*":
         print("Multiplication selected")
+        multiply = num1 * num2
+        print(f"Result: {multiply}")
 
     elif operation == "/":
         print("Division selected")
