@@ -28,5 +28,6 @@ while True:
 
     else:
         print("Invalid choice")
+        exit()
     
     print(f"Result: {result}")
