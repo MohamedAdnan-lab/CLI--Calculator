@@ -2,28 +2,26 @@ print("CLI Calculator")
 
 while True:
 
-    print("\n1- Add")
-    print("2- Subtract")
-    print("3- Multiply")
-    print("4- Divide")
+    num1 = int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
 
-    choice = input("Enter choice: ")
-    print(f"You selected: {choice}")
+    operation = input("Enter choice (+, -, *, /): ")
+    print(f"You selected: {operation}")
 
-    if choice == "1":
+    if operation == "+":
         print("Addition selected")
-        num1 = int(input("Enter first number: "))
-        num2 = int(input("Enter second number: "))
         add = num1 + num2
         print(f"Result: {add}")
 
-    elif choice == "2":
+    elif operation == "-":
         print("Subtraction selected")
+        subtract = num1 - num2
+        print(f"Result: {subtract}")
 
-    elif choice == "3":
+    elif operation == "*":
         print("Multiplication selected")
 
-    elif choice == "4":
+    elif operation == "/":
         print("Division selected")
 
     else:
